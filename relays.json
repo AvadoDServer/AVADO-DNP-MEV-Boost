@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-08",
   "network": "mainnet",
   "relays": [
     {
@@ -145,6 +145,17 @@
       "status": "retired",
       "statusSince": "2026-10-11",
       "note": "This relay has shut down."
+    },
+    {
+      "id": "eden",
+      "name": "Eden",
+      "url": "https://0xb3ee7afcf27f1f1259ac1787876318c6584ee353097a50ed84f51a1f21a323b3736f271a895c7ce918c038e4265918be@relay.edennetwork.io",
+      "about": "https://www.edennetwork.io/",
+      "filtering": "sanctions",
+      "recommended": false,
+      "status": "retired",
+      "statusSince": "2026-12-08",
+      "note": "Eden Network shut down in August 2025; relay.edennetwork.io no longer exists. Still set on some AVADO boxes in December 2026."
     }
   ]
 }

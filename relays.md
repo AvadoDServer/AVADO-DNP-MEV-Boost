@@ -1,4 +1,4 @@
-Generated from relays.json on 2026-10-11; do not edit by hand.
+Generated from relays.json on 2026-12-08; do not edit by hand.
 
 <!-- relays:start -->
 | Relay | Filtering | Status | Relay URL |
@@ -16,6 +16,7 @@ Generated from relays.json on 2026-10-11; do not edit by hand.
 | [Blocknative](https://www.blocknative.com/) | Filters sanctioned transactions | No longer running (since 2026-10-11) | `https://0x9000009807ed12c1f08bf4e81c6da3ba8e3fc3d953898ce0102433094e5f22f21102ec057841fcb81978ed1ea0fa8246@builder-relay-mainnet.blocknative.com` |
 | [Manifold](https://securerpc.com/) | No filtering | No longer running (since 2026-10-11) | `https://0x98650451ba02064f7b000f5768cf0cf4d4e492317d82871bdc87ef841a0743f69f0f1eea11168503240ac35d101c9135@mainnet-relay.securerpc.com` |
 | [Proof Relay](https://pon.network/) | No filtering | No longer running (since 2026-10-11) | `https://0xa44f64faca0209764461b2abfe3533f9f6ed1d51844974e22d79d4cfd06eff858bb434d063e512ce55a1841e66977bfd@proof-relay.ponrelay.com` |
+| [Eden](https://www.edennetwork.io/) | Filters sanctioned transactions | No longer running (since 2026-12-08) | `https://0xb3ee7afcf27f1f1259ac1787876318c6584ee353097a50ed84f51a1f21a323b3736f271a895c7ce918c038e4265918be@relay.edennetwork.io` |
 <!-- relays:end -->
 
 <!-- relays-string:start -->
